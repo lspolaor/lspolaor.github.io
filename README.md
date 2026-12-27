@@ -9,6 +9,7 @@ Homepage of Luca Spolaor (UC San Diego), published with GitHub Pages at https://
 | ai-projects.html | AI Projects, including a direct link to the joint ℝ⁹ project |
 | r9.html, r9/ | Joint ℝ⁹ paper, proof maps and interactive figures adapted from [Aria Halavati’s project page](https://ariahala.github.io/projects/r9.html), updated for Theorem 1.1 on 27 December 2026 |
 | analyticity.html, cylindrical.html | Interactive proof maps for the two preprints with Aria Halavati |
+| varifolds-ii.html | Interactive proof map for Stationary varifolds with singularities II with Camillo De Lellis, Jonas Hirsch and Zachary Lihn |
 | projects.css, diagrams/ | Project page styles and illustrations |
 | events.html | Events |
 | map.html | Placeholder for the interactive research map |

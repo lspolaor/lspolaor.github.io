@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 112" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5">
+  <title>A sequence of catenoidal necks joining the two sheets as they approach a double plane</title>
+  <style>
+    svg { color: #214f7e; stroke: currentColor; }
+    .mark { color: #b35227; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #99c8ef; }
+      .mark { color: #ffac7a; }
+    }
+    .mark { stroke: currentColor; }
+    .dot { fill: currentColor; stroke: none; }
+    .guide { stroke-dasharray: 3 4; opacity: .55; stroke-width: 1.2; }
+    .wash { fill: currentColor; fill-opacity: .09; }
+  </style>
+  <path class="guide" d="M5 56H235"/>
+  <defs>
+    <g id="neck">
+      <path class="wash" stroke="none" d="M-40-29C2-23 2 23-40 29A40 6 0 0 0 40 29C-2 23-2-23 40-29A40 6 0 0 0-40-29Z"/>
+      <path d="M-40-29C2-23 2 23-40 29M40-29C-2-23-2 23 40 29" stroke-width="2.1"/>
+      <ellipse cy="-29" rx="40" ry="6" class="wash"/>
+      <path d="M-40 29a40 6 0 0 0 80 0"/>
+      <path class="guide" d="M-40 29a40 6 0 0 1 80 0"/>
+      <path d="M-23-24C1-20 1 26-23 34M23-24C-1-20-1 26 23 34M-17-20a17 3 0 0 0 34 0M-17 20a17 3 0 0 0 34 0" stroke-width="1.2" opacity=".6"/>
+      <ellipse class="mark" rx="8.5" ry="2" stroke-width="2.4"/>
+    </g>
+    <path id="sheet" d="M16 56C30 56 32 53 39 53H43C47 53 46 50 53 50H60C67 50 67 45 74 45H88C99 45 103 36 114 36H144C158 36 158 24 175 24H207C220 24 225 18 234 13"/>
+  </defs>
+  <use href="#sheet"/>
+  <use href="#sheet" transform="translate(0 112) scale(1 -1)"/>
+  <use href="#neck" transform="translate(187 56) scale(1 1.1)"/>
+  <use href="#neck" transform="translate(108 56) scale(.6 .69)"/>
+  <use href="#neck" transform="translate(65 56) scale(.32 .38)"/>
+  <use href="#neck" transform="translate(42 56) scale(.17 .2)"/>
+  <use href="#neck" transform="translate(29 56) scale(.09 .1)"/>
+  <circle class="mark dot" cx="16" cy="56" r="3.5"/>
+  <text x="16" y="77" font-family="Georgia,serif" font-size="15" text-anchor="middle" fill="currentColor" stroke="none">0</text>
+</svg>

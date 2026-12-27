@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 112" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5">
+  <title>A catenoidal neck with its waist highlighted</title>
+  <style>
+    svg { color: #214f7e; stroke: currentColor; }
+    .mark { color: #b35227; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #99c8ef; }
+      .mark { color: #ffac7a; }
+    }
+    .mark { stroke: currentColor; }
+    .dot { fill: currentColor; stroke: none; }
+    .guide { stroke-dasharray: 3 4; opacity: .55; stroke-width: 1.2; }
+    .wash { fill: currentColor; fill-opacity: .09; }
+  </style>
+  <g transform="translate(120 56) rotate(-10)">
+    <path class="guide" d="M0-52V52"/>
+    <path class="wash" stroke="none" d="M-66-36C5-18 5 18-66 36A66 10 0 0 0 66 36C-5 18-5-18 66-36A66 10 0 0 0-66-36Z"/>
+    <path d="M-66-36C5-18 5 18-66 36M66-36C-5-18-5 18 66 36" stroke-width="1.9"/>
+    <ellipse cy="-36" rx="66" ry="10" class="wash"/>
+    <path d="M-66 36a66 10 0 0 0 132 0"/>
+    <path d="M-66 36a66 10 0 0 1 132 0" class="guide"/>
+    <g opacity=".62" stroke-width="1">
+      <path d="M-54-30C4-17 4 19-54 42M54-30C-4-17-4 19 54 42M-30-27C2-16 2 20-30 45M30-27C-2-16-2 20 30 45M0-26V46"/>
+      <path d="M-36-26a36 6 0 0 0 72 0M-19-14a19 3.5 0 0 0 38 0M-19 14a19 3.5 0 0 0 38 0M-36 26a36 6 0 0 0 72 0"/>
+    </g>
+    <ellipse class="mark" rx="12.75" ry="2.7" stroke-width="2.3"/>
+  </g>
+</svg>

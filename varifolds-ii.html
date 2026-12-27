@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stationary varifolds with singularities II · Luca Spolaor</title>
+<meta name="description" content="Camillo De Lellis, Jonas Hirsch, Zachary Lihn and Luca Spolaor construct a stationary varifold with infinite topology near a flat singularity. Interactive proof map and use of AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="projects.css">
+<link rel="canonical" href="https://lspolaor.github.io/varifolds-ii.html">
+</head>
+<body class="paper">
+<header class="top">
+<div class="wrap">
+<a class="brand" href="index.html">Luca Spolaor</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="index.html">About</a></li>
+<li><a href="research.html">Human Projects</a></li>
+<li><a href="ai-projects.html" aria-current="true">AI Projects</a></li>
+<li><a href="events.html">Events</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main class="wrap">
+<header class="paper-title">
+  <a class="back" href="ai-projects.html#de-lellis-hirsch-lihn-spolaor-varifolds-ii">← AI Projects</a>
+  <h1>Stationary varifolds with singularities II</h1>
+  <p class="authors">Camillo De Lellis · Jonas Hirsch · Zachary Lihn · Luca Spolaor</p>
+  <p class="links"><a href="https://arxiv.org/pdf/2609.20647">Paper (PDF)</a><a href="https://arxiv.org/abs/2609.20647">arXiv:2609.20647</a><a href="https://cvgmt.sns.it/paper/8226/">cvGMT</a><a href="#ai-disclosure">Use of AI ↓</a></p>
+</header>
+
+<section class="proof-map" aria-label="Interactive proof map">
+  <div class="theorem">
+    <p class="eyebrow">Main result · Theorem 1.1</p>
+    <h2>Infinite topology at a flat singularity</h2>
+    <p>For every <i>m</i> ≥ 3 we construct a smooth metric near the origin in ℝ<sup><i>m</i>+1</sup> and a stationary integral <i>m</i>‑varifold whose tangent at the origin is a plane of multiplicity two. Away from the origin it is a smooth, properly immersed minimal hypersurface with infinite topology in every neighborhood of the origin.</p>
+    <a class="source" href="https://arxiv.org/pdf/2609.20647v1#page=1">Theorem statement · p. 1 ↗</a>
+  </div>
+  <svg class="branches" viewBox="0 0 900 56" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M144 56V44Q144 31 157 31H322Q335 31 335 18V1M450 56V1M756 56V44Q756 31 743 31H578Q565 31 565 18V1"/>
+    <path d="M330 8l5-7 5 7M445 8l5-7 5 7M560 8l5-7 5 7"/>
+  </svg>
+  <div class="steps">
+    <details id="sheets">
+      <summary>
+        <span class="eyebrow">Base model · §§2–3</span>
+        <img src="diagrams/plateaus.svg" width="240" height="112" alt="">
+        <span class="step-title">Two minimal sheets</span>
+        <span class="description">At each chosen center, the two sheets have parallel tangent planes. We can adjust the distance between them.</span>
+        <span class="toggle">Proof steps</span>
+      </summary>
+      <ol>
+        <li>Start with a minimal graph in two variables. Add a function of the remaining variables with flat plateaus. The resulting function <i>u</i> and its negative give the two sheets. <a href="https://arxiv.org/pdf/2609.20647v1#page=2">Equation (2.1) · p. 2 ↗</a></li>
+        <li>Choose one metric that makes both graphs minimal, even where they cross. On the plateaus the metric is Euclidean. <a href="https://arxiv.org/pdf/2609.20647v1#page=3">Proposition 3.1 · p. 3 ↗</a></li>
+      </ol>
+    </details>
+    <details id="neck">
+      <summary>
+        <span class="eyebrow">Gluing · §4</span>
+        <img src="diagrams/catenoid.svg" width="240" height="112" alt="">
+        <span class="step-title">A catenoidal neck</span>
+        <span class="description">We remove a disk from each sheet and join the two boundaries with a neck whose ends may cross.</span>
+        <span class="toggle">Proof steps</span>
+      </summary>
+      <ol>
+        <li>Deform a truncated catenoid to match the sheets, letting the boundary height vary as we solve the minimal surface equation. <a href="https://arxiv.org/pdf/2609.20647v1#page=5">Proposition 4.1 · p. 5 ↗</a></li>
+        <li>Blend the ends into the sheets on an annulus. A local change of metric cancels the resulting mean curvature. <a href="https://arxiv.org/pdf/2609.20647v1#page=6">Proposition 4.3 · p. 6 ↗</a></li>
+      </ol>
+    </details>
+    <details id="assembly">
+      <summary>
+        <span class="eyebrow">Construction · §5</span>
+        <img src="diagrams/necks.svg" width="240" height="112" alt="">
+        <span class="step-title">Infinitely many necks</span>
+        <span class="description">The necks accumulate at the origin. Their waists shrink so quickly that the ambient metric stays smooth there.</span>
+        <span class="toggle">Proof steps</span>
+      </summary>
+      <ol>
+        <li>Choose disjoint gluing regions approaching the origin. Make the waist radii decay faster than every power of the gluing radii. <a href="https://arxiv.org/pdf/2609.20647v1#page=11">Choice of scales · pp. 11–12 ↗</a></li>
+        <li>Match the plateau heights to the necks. The metric corrections tend to zero with all their derivatives, while infinitely many necks remain in every neighborhood. <a href="https://arxiv.org/pdf/2609.20647v1#page=12">Lemma 5.1 and conclusion · p. 12 ↗</a></li>
+      </ol>
+    </details>
+  </div>
+</section>
+
+<section class="related">
+  <p class="eyebrow">The role of the metric</p>
+  <h2>Why allow the sheets to cross?</h2>
+  <p>For a fixed gluing radius, keeping the neck embedded would put a lower bound on its waist size. Allowing the ends to cross lets us choose a waist small enough to control every derivative of the metric. The earlier example had a C<sup>1,α</sup> metric. Here the metric is C<sup>∞</sup>.</p>
+  <p class="links"><a href="research.html#de-lellis-hirsch-spolaor-varifolds">Earlier paper with Camillo De Lellis and Jonas Hirsch</a><a href="https://arxiv.org/pdf/2609.20647v1#page=13">Remark 5.2 · p. 13 ↗</a></p>
+</section>
+
+<section id="ai-disclosure" class="disclosure">
+  <h2>Use of AI</h2>
+  <p>We asked Astra how to match the two sheets to a neck. It suggested splitting the variables to create flat plateaus and allowing the necks to intersect themselves. It also suggested a formula for a single metric that makes both graphs minimal.</p>
+  <p class="links"><a href="https://arxiv.org/pdf/2609.20647v1#page=2">Construction · pp. 2–3 ↗</a><a href="https://arxiv.org/pdf/2609.20647v1#page=4">Lemma 3.3 · p. 4 ↗</a></p>
+</section>
+</main>
+<footer>
+<div class="wrap">Luca Spolaor · Department of Mathematics · University of California San Diego</div>
+</footer>
+</body>
+</html>
