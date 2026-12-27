@@ -40,7 +40,7 @@
   root.innerHTML = `
     <div class="atlas-filters">
       <div class="atlas-groups" role="group" aria-label="Project collection">
-        ${Object.entries({all:'All', human:'Human Projects', ai:'AI Projects'}).map(([id, label]) =>
+        ${Object.entries({all:'All', human:'Human Only', ai:'AI-Human Projects'}).map(([id, label]) =>
           `<button type="button" data-group="${id}" aria-pressed="false">${label} <span>${groups[id].length}</span></button>`).join('')}
       </div>
       <input type="search" aria-label="Search the map by title or author" placeholder="Search by title or author">

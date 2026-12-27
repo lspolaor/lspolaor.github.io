@@ -179,6 +179,9 @@
   .atlas-year { display: block; margin-bottom: 3px; }
   .atlas-details { padding: 12px; }
 }
+@container (max-width: 310px) {
+  .atlas-groups span { display: block; margin: 0; }
+}
 @media (pointer: coarse) {
   #spolaor-atlas .atlas-nodes button, .atlas-paper summary { min-height: 44px; }
 }

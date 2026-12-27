@@ -130,7 +130,7 @@ footer .wrap { padding-block: 18px 28px; }
   .top nav ul { gap: 4px 12px; justify-content: space-between; }
   .top nav a { font-size: 16px; letter-spacing: .03em; }
 }
-@media (max-width: 369px) {
+@media (max-width: 420px) {
   .top nav ul { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

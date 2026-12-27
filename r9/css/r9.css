@@ -204,4 +204,5 @@ body{--navy:var(--blue);--mute:var(--muted);--gold:#c69214}
 .record .resources{display:flex;gap:.5em 1.2em;flex-wrap:wrap;font-size:.93rem}
 .record .disclosure,.record .publication{color:var(--muted);font-size:.87rem}
 .record footer{border-top:1px solid var(--rule);margin-top:2rem}
-@media(max-width:440px){.top nav a{font-size:16px;letter-spacing:.035em}.top nav ul{gap:4px 13px}}
+@media(max-width:480px){.top nav a{font-size:16px;letter-spacing:.035em}.top nav ul{gap:4px 13px}}
+@media(max-width:420px){.top nav ul{display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:24px}}
