@@ -229,3 +229,7 @@ body{--navy:var(--blue);--mute:var(--muted);--gold:#c69214}
 .cyclic-family img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px}
 .cyclic-family figcaption{font-size:.88rem;color:var(--muted);margin-top:.65rem;line-height:1.5}
 .cyclic-family figure>a{display:block}
+
+#scherk-drawing{width:100%;height:clamp(390px,71vw,650px);border:1px solid var(--rule);border-radius:10px;display:block}
+#scherk .scherk-equation{font:clamp(1rem,2.5vw,1.28rem)/1.6 Georgia,serif;color:var(--blue);margin:1.2em auto;text-align:center;letter-spacing:0}
+#scherk .scherk-equation i{font-size:1em}

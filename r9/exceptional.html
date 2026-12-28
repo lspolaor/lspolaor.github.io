@@ -29,7 +29,7 @@
 </nav>
 </div>
 </header>
-<main><nav class="bar" aria-label="Breadcrumb and paper links"><div class="trail"><a href="/ai-projects.html">AI-Human Projects</a><a href="/r9.html">Hypersurfaces in ℝ⁹</a><span aria-current="page">Exceptional points</span></div><a href="/r9/singular-set-R9.pdf">Paper <span>· 273 pages</span> ↗</a></nav><header class="statement">
+<main><nav class="bar" aria-label="Breadcrumb and paper links"><div class="trail"><a href="/ai-projects.html">AI-Human Projects</a><a href="/r9.html">Hypersurfaces in ℝ⁹</a><span aria-current="page">Exceptional points</span></div><a href="/r9/singular-set-R9.pdf">Paper <span>· 279 pages</span> ↗</a></nav><header class="statement">
 <span class="overline">Proposition 34.1</span>
 <h1>What happens at an exceptional point?</h1>
 <p>Let <i>S</i> be the singular set and <i>S</i>′ its set of accumulation points. At an exceptional point <i>x</i>, the tangent cone lies outside the <a href="/r9/structure.html#types">four distinguished models</a>. Other singular points approach <i>x</i>. The theorem leaves open whether such points occur.</p>
@@ -62,10 +62,27 @@
 <p>On the unit sphere, the cylinder <i>C</i><sub>3,3</sub> × ℝ has two antipodal singular points. We construct infinitely many stationary links with exactly those points and the same tangent cone at each. All are smooth and embedded elsewhere. For each new link, the enclosed region switches sides between the two poles. A cylinder keeps the same side.</p>
 <figure><a href="/r9/assets/r9/cyclic-links.svg" aria-label="Open the three-panel diagram at full size"><picture><source media="(max-width:680px)" srcset="/r9/assets/r9/cyclic-links-mobile.svg"><img width="1220" height="654" src="/r9/assets/r9/cyclic-links.svg" alt="The blue region stays on the right in a cylindrical link. In a schematic cyclic link it lies on the right near the north pole and on the left near the south pole. The limiting walls form a cross."></picture></a>
 <figcaption>Each disk shows height vertically and the relative sizes of the two four-dimensional blocks horizontally. The middle panel illustrates one possible slice. The full link is connected. Only the limiting walls cross. <a href="/r9/assets/r9/cyclic-links.svg">Enlarge diagram ↗</a></figcaption></figure>
-<p>We combine each of two reflections with a rotation through π/<i>m</i> in the quaternionic Hopf quotient. For all sufficiently large integers <i>m</i> the construction gives a link as above. Its area divided by the area of the unit seven-sphere approaches 1 + 15π/32 from below. Multiplying <i>m</i> by 12 strictly increases this ratio for large <i>m</i>, so the resulting links cannot all be rotations of one another.</p>
+<p>We combine each of two reflections with a rotation through π/<i>m</i> in the quaternionic Hopf quotient. For all sufficiently large integers <i>m</i> the construction gives a link as above. Its area divided by the area of the unit seven-sphere approaches 1 + 15π/32 from below. The <a href="#scherk">sharp density formula</a> below gives infinitely many distinct values.</p>
 <p>Every member of this family is unstable. In fact, for any <i>m</i> ≥ 2 the symmetries already exclude stability if the link has the stated regularity and two Clifford ends. At <i>m</i> = 1 the constrained minimizers are cylinders.</p>
 <div class="line-links"><a href="/r9/singular-set-R9.pdf#page=263">Theorem L.1 · construction ↗</a><a href="/r9/singular-set-R9.pdf#page=268">Density bounds ↗</a><a href="/r9/singular-set-R9.pdf#page=269">Proposition L.3 · instability ↗</a></div>
 </div>
+<div class="cyclic-family" id="scherk">
+<span class="overline">Appendix L · Theorem L.4</span>
+<h3>How the sheets connect</h3>
+<p>From a distance the links approach two walls that cross. Close to the crossing the sheets bend and reconnect. The pattern repeats as we travel around a circle in the Hopf quotient.</p>
+<figure>
+<iframe src="/r9/assets/r9/scherk.html" id="scherk-drawing" title="Rotate Scherk’s surface and change the angle of a planar slice" loading="lazy" referrerpolicy="no-referrer"></iframe>
+<figcaption>The highlighted curve marks the selected slice. Move the slice angle from 0° through 90° to 180° to see the four arms reconnect. At 90° the planar section is a cross. The surface stays smooth. <a href="/r9/assets/r9/scherk.html">Open the interactive figure ↗</a></figcaption>
+</figure>
+<p>For each symmetry order <i>m</i> we identify points one period apart and magnify lengths by 2<i>m</i>. After shifting the angle, the boundaries in this quotient converge smoothly, with multiplicity one, to the product of a plane and Scherk’s singly periodic minimal surface.</p>
+<p class="scherk-equation" aria-label="Hyperbolic sine of X times hyperbolic sine of Z plus cosine of Y equals zero">sinh <i>X</i> sinh <i>Z</i> + cos <i>Y</i> = 0</p>
+<p>Here <i>X</i> measures the imbalance between the two blocks, <i>Z</i> measures height and <i>Y</i> runs around a period. The theorem applies on subsets of the base two-sphere whose area fraction tends to one. The angle shift may depend on the base point.</p>
+<p>The area saved in one period determines the leading term in the density deficit. With Θ<sub><i>m</i></sub> equal to the link area divided by the area of the unit seven-sphere, we obtain</p>
+<p class="scherk-equation" aria-label="Theta m equals one plus fifteen pi over thirty-two minus three log two over two m plus little o of one over m">Θ<sub><i>m</i></sub> = 1 + 15π/32 − (3 log 2)/(2<i>m</i>) + <i>o</i>(1/<i>m</i>).</p>
+<p>The singular set of each cone in the family is exactly the line through the two poles. It contains no isolated singularities. This calculation alone does not rule out isolated singularities accumulating at a point of a different stationary hypersurface with the same tangent cone.</p>
+<div class="line-links"><a href="/r9/singular-set-R9.pdf#page=272">Theorem L.4 and proof · p. 272 ↗</a><a href="/r9/singular-set-R9.pdf#page=273">Three sections · p. 273 ↗</a></div>
+</div>
+<script defer src="/r9/js/scherk-frame.js"></script>
 <div class="ray-case">
 <figure><svg viewBox="0 0 256 198" role="img" aria-label="A diameter with two marked poles. The region has smaller first norm at the positive pole and larger first norm at the negative pole.">
 <circle cx="128" cy="99" r="68" fill="var(--wash)" stroke="var(--rule)" stroke-width="1.35"/>
