@@ -222,3 +222,10 @@ body{--navy:var(--blue);--mute:var(--muted);--gold:#c69214}
   .ray-case svg{width:min(100%,215px)}
   .ray-case figcaption{margin-top:.45rem}
 }
+
+.cyclic-family{scroll-margin-top:1.2rem;border-top:1px solid var(--rule);padding:1.5rem 0 1.8rem}
+.cyclic-family h3{font-size:1.8rem;margin-bottom:.75rem}
+.cyclic-family figure{margin:1.5rem 0}
+.cyclic-family img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px}
+.cyclic-family figcaption{font-size:.88rem;color:var(--muted);margin-top:.65rem;line-height:1.5}
+.cyclic-family figure>a{display:block}
