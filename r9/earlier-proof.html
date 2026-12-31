@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The earlier proof of the classification of minimizing cones in ℝ⁸ in §11 of the ℝ⁹ paper. Compare the two normal fits, the treatment of small errors and the minimizing competitors.">
+  <meta name="author" content="Aria Halavati, Zachary Lihn and Luca Spolaor">
+  <meta name="referrer" content="no-referrer">
+  <title>Earlier proof and comparison · Minimizing cones in ℝ⁸ · Minimizing hypersurfaces in ℝ⁹</title>
+  <link rel="icon" href="/r9/assets/r9/sign.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&amp;family=Inter:wght@400;500;600;700&amp;family=Source+Serif+4:wght@400;600&amp;display=swap">
+  <link rel="canonical" href="https://lspolaor.github.io/r9/earlier-proof.html">
+  <script src="/r9/js/theme.js"></script>
+  <link rel="stylesheet" href="/r9/css/r9.css">
+  <script defer src="/r9/js/r9.js"></script>
+  <link rel="stylesheet" href="/r9/css/proof-map.css">
+  <script defer src="/r9/js/proof-map.js?v=2"></script>
+
+  <style>
+    .comparison { margin: 2rem 0 2.5rem; }
+    .comparison h2 { margin-bottom: 1.1rem; }
+    .comparison h3 { font-size: 1.55rem; margin: 0 0 .9rem; }
+    .comparison .pair { border-top: 1px solid var(--rule); padding: 1.3rem 0; }
+    .comparison .versions { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.8rem; }
+    .versions p { font-size: .93rem; line-height: 1.55; }
+    .versions p:last-child { padding-left: 1.8rem; border-left: 1px solid var(--rule); }
+    .versions .overline { display: block; margin: 0 0 .45rem; }
+    .versions p:last-child .overline { color: var(--pin); }
+    .equation { color: var(--blue); font: 1.14rem/1.55 var(--serif); text-align:center; }
+    .forms span { display: block; }
+    @media(max-width: 680px) {
+      .comparison .versions { grid-template-columns: 1fr; gap: 1rem; }
+      .versions p:last-child { padding-left: 0; border-left: 0; }
+    }
+  </style>
+</head>
+<body class="joint cones">
+    <header class="top">
+<div class="wrap">
+<a class="brand" href="/index.html">Luca Spolaor</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="/index.html">About</a></li>
+<li><a href="/research.html">Human Only</a></li>
+<li><a href="/ai-projects.html" aria-current="location">AI-Human Projects</a></li>
+<li><a href="/events.html">Events</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main>
+<nav class="bar" aria-label="Breadcrumb and paper">
+  <div class="trail"><a href="/r9.html">Hypersurfaces in ℝ⁹</a><a href="/r9/cones.html">Minimizing cones</a><span aria-current="page">Earlier proof</span></div>
+  <a href="/r9/singular-set-R9.pdf#page=42">Read §11 of the ℝ⁹ paper ↗</a>
+</nav>
+<header class="statement">
+  <span class="overline">Theorem 11.1 · Earlier proof</span>
+  <h1>Two proofs of the ℝ⁸ classification</h1>
+  <p>Both arguments recover the link of a nonflat minimizing cone from its unit normal. The difference is what they prove about the error. Section 11 first shows that the normal is linear and then identifies the product. The <a href="/r9/cones.html">current proof</a> chooses a candidate product from the fit and proves that its normal agrees with the given one.</p>
+  <div class="line-links"><a href="#comparison">Compare the arguments ↓</a><a href="#proof">Earlier proof map ↓</a><a href="#checks">§11 certificates ↓</a><a href="/r9/cones.html#proof">Current proof ↗</a></div>
+</header>
+<section class="comparison" id="comparison" aria-labelledby="comparison-title">
+  <h2 id="comparison-title">What changes in the proof?</h2>
+  <div class="pair">
+    <h3>Which error has to vanish?</h3>
+    <div class="versions">
+      <p><span class="overline">Earlier proof · §11</span>Minimize <i>E</i>|ν − <i>TX</i>|² over all linear maps <i>T</i>, where <i>E</i> is the average over the link. The spectral estimates give <a href="#step-4">0 ≤ <i>z</i> ≤ 1/15</a> for this minimum. If <i>z</i> vanishes, the normal is linear. One then determines its two eigenvalues and their multiplicities.</p>
+      <p><span class="overline">Current proof</span>The best <a href="/r9/cones.html#fit">symmetric fit</a> has error <i>m</i> &lt; 0.064. Its leading eigendirections determine a rank-three or rank-four projection and a specific product matrix <i>A</i><sub>j</sub>. The target is <i>D</i><sub>j</sub> = <i>E</i>|ν − <i>A</i><sub>j</sub><i>X</i>|². Since <i>z</i> ≤ <i>m</i> ≤ <i>D</i><sub>j</sub>, vanishing of this error identifies the product at once.</p>
+    </div>
+  </div>
+  <div class="pair">
+    <h3>What happens near a product?</h3>
+    <div class="versions">
+      <p><span class="overline">Earlier proof · §11</span>The proof splits at <i>z</i> = 6 × 10⁻⁵. For <a href="#step-5">small positive errors</a>, rounding the fitted matrix leaves three possible multiplicity patterns. Geometric and moment arguments exclude them. Above the threshold, exact arithmetic excludes <a href="#step-6">63 parameter cells</a>.</p>
+      <p><span class="overline">Current proof</span>Of the <a href="/r9/cones.html#checks">23 moment identities</a>, 21 give contradictions. The two intervals meeting zero give <i>cD</i><sub>j</sub> + <i>Q</i> = 0 with <i>c</i> &gt; 0 and <i>Q</i> ≥ 0. This forces <i>D</i><sub>j</sub> = 0 without dividing by it. The same test therefore covers arbitrarily small positive errors and the exact product.</p>
+    </div>
+  </div>
+  <div class="pair">
+    <h3>How is the stable cone <i>C</i><sub>1,5</sub> excluded?</h3>
+    <div class="versions">
+      <p><span class="overline">Earlier proof · §11</span>Stability allows this product. A <a href="#step-8">competitor that contracts a two-plane</a> near the vertex decreases its area and rules it out as a minimizer.</p>
+      <p><span class="overline">Current proof</span>A <a href="/r9/cones.html#comparison">radial comparison on both sides</a> gives |<i>Ef</i>| &lt; 1.660 for <i>f</i> = tr(<i>B</i>³)/|<i>B</i>|², with <i>B</i> = dν and <i>f</i> = 0 where <i>B</i> = 0. The value 4/√5 on <i>C</i><sub>1,5</sub> violates the bound. The comparison also supplies constraints for the moment identities.</p>
+    </div>
+  </div>
+  <p>Both proofs are computer-assisted. The 63 cells cover a range bounded away from zero. The 23 identities also address the choice of rank and the intervals containing zero.</p>
+</section>
+<section class="proof" id="proof" aria-label="Interactive proof map">
+  <div class="toolbar">
+    <h2><a href="#proof">Earlier proof · §11</a></h2>
+    <a href="/r9/singular-set-R9.pdf#page=10">Figure 1.7.1 · p. 10</a>
+    <select aria-label="Jump to a result" hidden>
+      <option value="">Jump to a result</option>
+    </select>
+  </div>
+  <p class="hint">Select a step for an explanation and a link to the paper. Arrows point to the results that use it.</p>
+  <div class="workspace">
+    <div class="maps">
+      <nav class="graph cones-map" data-map="proof" data-default="step-9" aria-label="Proof steps">
+        <svg class="edges" aria-hidden="true"></svg>
+        <a class="node" style="grid-area: step-1" href="#step-1">
+          <span class="ref">Appendix B</span>
+          <span class="node-title">Cut distances</span>
+        </a>
+        <a class="node" style="grid-area: step-2" href="#step-2">
+          <span class="ref">§11.2</span>
+          <span class="node-title">Stability and two-sided contact</span>
+        </a>
+        <a class="node" style="grid-area: step-3" href="#step-3">
+          <span class="ref">Appendix C</span>
+          <span class="node-title">The first eigenspace</span>
+        </a>
+        <a class="node" style="grid-area: step-4" href="#step-4">
+          <span class="ref">§11.2</span>
+          <span class="node-title">Approximating the normal</span>
+          <span class="caption">0 ≤ z ≤ 1/15</span>
+        </a>
+        <a class="node" style="grid-area: step-5" href="#step-5">
+          <span class="ref">§11.3</span>
+          <span class="node-title">Small positive errors</span>
+          <span class="caption">0 &lt; z ≤ 6 × 10⁻⁵</span>
+        </a>
+        <a class="node" style="grid-area: step-6" href="#step-6">
+          <span class="ref">§11.7</span>
+          <span class="node-title">Computer-assisted exclusion</span>
+          <span class="caption">6 × 10⁻⁵ &lt; z ≤ 1/15</span>
+        </a>
+        <a class="node" style="grid-area: step-7" href="#step-7">
+          <span class="ref">§11.6</span>
+          <span class="node-title">Zero error</span>
+          <span class="caption">ν = T<sub>∗</sub>X</span>
+        </a>
+        <a class="node" style="grid-area: step-8" href="#step-8">
+          <span class="ref">§11.5</span>
+          <span class="node-title">Excluding C₁,₅</span>
+        </a>
+        <a class="node result" style="grid-area: step-9" href="#step-9">
+          <span class="ref">Theorem 11.1</span>
+          <span class="node-title">Classification in ℝ⁸</span>
+          <span class="caption">C₂,₄ and C₃,₃</span>
+        </a>
+      </nav>
+    </div>
+    <div class="inspector">
+      <div class="notes" aria-live="polite">
+        <article id="step-1" data-uses="">
+          <div class="labelpair"><span class="overline">Appendix B</span><a href="/r9/singular-set-R9.pdf#page=162" target="_blank" rel="noopener">Paper p. 162 ↗</a></div>
+          <h2 tabindex="-1">Cut distances</h2>
+          <p>The link is the intersection of the cone with the unit sphere. Estimates on how far normal geodesics on either side remain distance minimizing give a cone density below 1.771.</p>
+        </article>
+        <article id="step-2" data-uses="">
+          <div class="labelpair"><span class="overline">§11.2</span><a href="/r9/singular-set-R9.pdf#page=43" target="_blank" rel="noopener">Paper p. 43 ↗</a></div>
+          <h2 tabindex="-1">Stability and two-sided contact</h2>
+          <p>Write <i>V</i> = |dν|² − 6 and let <i>E</i> denote the area average on Σ. For every smooth <i>u</i> on Σ, two-sided contact and cone stability give, respectively,</p>
+          <p class="equation forms">
+            <span><i>E</i>(|∇<i>u</i>|² + <i>Vu</i>²) ≥ 0,</span>
+            <span><i>E</i>(|∇<i>u</i>|² + (¼ − <i>V</i>)<i>u</i>²) ≥ 0.</span>
+          </p>
+          <p>Here Σ is the link and ν is its unit normal. See Lemma E.1 for the contact argument.</p>
+        </article>
+        <article id="step-3" data-uses="">
+          <div class="labelpair"><span class="overline">Appendix C</span><a href="/r9/singular-set-R9.pdf#page=167" target="_blank" rel="noopener">Paper p. 167 ↗</a></div>
+          <h2 tabindex="-1">The first eigenspace</h2>
+          <p>The first positive eigenvalue of the link Laplacian is 6. The coordinate functions span its entire eigenspace.</p>
+        </article>
+        <article id="step-4" data-uses="step-1 step-2 step-3">
+          <div class="labelpair"><span class="overline">§11.2</span><a href="/r9/singular-set-R9.pdf#page=43" target="_blank" rel="noopener">Paper p. 43 ↗</a></div>
+          <h2 tabindex="-1">Approximating the normal</h2>
+          <p>Let z be the least mean squared error in approximating ν by a linear function of position. Alternating estimates for the scalar Laplacian and a Clifford operator give z ≤ 1/15.</p>
+        </article>
+        <article id="step-5" data-uses="step-4">
+          <div class="labelpair"><span class="overline">§11.3</span><a href="/r9/singular-set-R9.pdf#page=44" target="_blank" rel="noopener">Paper p. 44 ↗</a></div>
+          <h2 tabindex="-1">Small positive errors</h2>
+          <p>For 0 &lt; z ≤ 6 × 10⁻⁵, rounding a symmetric approximation gives three possible eigenvalue multiplicities. A two-plane comparison, moment identities and reflection rule them out in turn.</p>
+        </article>
+        <article id="step-6" data-uses="step-4">
+          <div class="labelpair"><span class="overline">§11.7</span><a href="/r9/singular-set-R9.pdf#page=48" target="_blank" rel="noopener">Paper p. 48 ↗</a></div>
+          <h2 tabindex="-1">Computer-assisted exclusion</h2>
+          <p>For 6 × 10⁻⁵ &lt; z ≤ 1/15, the three sign cases require 27, 23 and 13 parameter cells. The checker verifies in exact arithmetic that the 63 cells cover the allowed region and that the moment inequalities contradict one another on each cell.</p>
+          <div class="line-links"><a href="#checks">Code and certificates ↓</a></div>
+        </article>
+        <article id="step-7" data-uses="step-5 step-6">
+          <div class="labelpair"><span class="overline">§11.6</span><a href="/r9/singular-set-R9.pdf#page=47" target="_blank" rel="noopener">Paper p. 47 ↗</a></div>
+          <h2 tabindex="-1">Zero error</h2>
+          <p>With z = 0, the unit normal is exactly linear in position. The two eigenspaces of the minimizing matrix identify the link as a Clifford product of spheres.</p>
+        </article>
+        <article id="step-8" data-uses="step-7">
+          <div class="labelpair"><span class="overline">§11.5</span><a href="/r9/singular-set-R9.pdf#page=46" target="_blank" rel="noopener">Paper p. 46 ↗</a></div>
+          <h2 tabindex="-1">Excluding C₁,₅</h2>
+          <p>Although C₁,₅ is stable, contracting a two-plane near its vertex lowers its area. This competitor rules out area minimization.</p>
+        </article>
+        <article id="step-9" data-uses="step-7 step-8">
+          <div class="labelpair"><span class="overline">Theorem 11.1</span><a href="/r9/singular-set-R9.pdf#page=42" target="_blank" rel="noopener">Paper p. 42 ↗</a></div>
+          <h2 tabindex="-1">Classification in ℝ⁸</h2>
+          <p>The draft concludes that, up to rotation, C₂,₄ and C₃,₃ are the only nonflat seven-dimensional perimeter-minimizing boundary cones in ℝ⁸. The flat case is a hyperplane.</p>
+        </article>
+        <div class="step-controls" hidden>
+          <button type="button" data-shift="-1">← Previous step</button>
+          <button type="button" data-shift="1">Next step →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <dialog aria-label="Proof step">
+    <form method="dialog"><button aria-label="Close proof step">Back to map ×</button></form>
+  </dialog>
+</section>
+<section class="checks" id="checks"><h2>Checking the 63 cells in §11</h2><p>Here <i>z</i> is the least mean squared error of a linear fit to the normal. The three sign cases require 27, 23 and 13 cells. Section 11.7 explains how the moment inequalities lead to the finite tests.</p>
+    <p>Extract the <a href="https://ariahala.github.io/files/r9/classification-checks.zip" download>code and certificates (ZIP)</a>. In the extracted directory, run <code>python3 -B verify_all.py</code> with Python 3.10 or later, NumPy and assertions enabled. The <a href="https://ariahala.github.io/files/r9/replay.txt">verification log</a> reports the 27 arithmetic checks. The derivation of the inequalities still requires mathematical review.</p>
+    <h3>Integer factors and rational tables</h3><div class="line-links"><a href="https://ariahala.github.io/files/r9/checks/classification/rank2.npz" download>rank2.npz</a><a href="https://ariahala.github.io/files/r9/checks/classification/rank3.npz" download>rank3.npz</a><a href="https://ariahala.github.io/files/r9/checks/classification/rank4.npz" download>rank4.npz</a><a href="https://ariahala.github.io/files/r9/checks/classification/boost_nash.json" download>boost_nash.json</a><a href="https://ariahala.github.io/files/r9/checks/classification/boost_rows.json" download>boost_rows.json</a><a href="https://ariahala.github.io/files/r9/checks/classification/dirac_rows.json" download>dirac_rows.json</a></div></section>
+<nav class="related" aria-label="Related results">
+  <a href="/r9/cones.html">← Current proof</a>
+  <a href="/r9/cones.html#sections">Explore the two cones</a>
+  <a href="/r9.html">Hypersurfaces in ℝ⁹</a>
+</nav>
+<p class="notice">We made extensive use of Astra 6.3 to generate this draft. The arguments still need independent review. <a href="/r9.html#ai-disclosure">AI disclosure</a></p></main>
+</body></html>
